@@ -1,9 +1,9 @@
 # Pi Lab — [pilab.app](https://pilab.app)
 
-Application web d'entraînement en mathématiques, du collège au master : l'élève importe ses propres cours et l'application les transforme en exercices corrigés et en outils de révision, grâce à l'IA.
+AI-powered math practice web app, from middle school to master's level: students import their own course material and the app turns it into corrected exercises and revision tools.
 
-**Mon rôle :** cofondateur — conception du produit et développement de l'application web (front-end, back-end, intégration de l'IA).
+**My role:** co-founder — product design and web app development (front-end, back-end, AI integration).
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Python` `IA générative`
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Python` `Generative AI`
 
-> Produit en cours de lancement : le code est privé. Démo sur demande.
+> Product in launch phase: the code is private. Demo on request.

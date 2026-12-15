@@ -1,4 +1,4 @@
-# Pi Lab — [pilab.app](https://pilab.app)
+# Pi Lab
 
 AI-powered math practice web app, from middle school to master's level: students import their own course material and the app turns it into corrected exercises and revision tools.
 
@@ -6,4 +6,4 @@ AI-powered math practice web app, from middle school to master's level: students
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Python` `Generative AI`
 
-> Product in launch phase: the code is private. Demo on request.
+> In development: the code is private.
